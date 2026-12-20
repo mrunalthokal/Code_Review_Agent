@@ -1,4 +1,4 @@
-# AI Code Review & Security Analysis Agent - Milestone 1
+# AI Code Review & Security Analysis Agent - Milestones
 
 ## Setup
 ```
